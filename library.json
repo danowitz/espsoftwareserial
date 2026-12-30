@@ -25,6 +25,6 @@
     ],
     "dependencies":
     {
-        "ghostl": "https://github.com/danowitz/ghostl"
+        "ghostl": "https://github.com/danowitz/ghostl#52a206b3fab6cf3a0aa5089b2acb911180543ce6"
     }
 }
